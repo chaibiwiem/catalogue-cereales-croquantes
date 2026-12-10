@@ -1,0 +1,24 @@
+CATALOGUE CÉRÉALES CROQUANTES 2027 — site statique prêt pour Vercel
+
+Contenu
+  index.html                               le catalogue feuilletable (pages qui tournent, 12 pages)
+  catalogue-cereales-croquantes-2027.pdf   le PDF téléchargeable (bouton « PDF »)
+  pages/ (images des pages)  js/ (page-flip, licence MIT)  assets/  fonts/  vercel.json
+
+Mise en ligne sur Vercel — méthode sans code
+  1. Décompressez ce zip.
+  2. Allez sur https://vercel.com/new et connectez-vous.
+  3. Faites glisser le dossier « catalogue-cereales-croquantes » dans la zone de dépôt.
+  4. Cliquez Deploy. Vercel vous donne un lien du type https://catalogue-xxx.vercel.app
+
+Méthode en ligne de commande
+  npm i -g vercel
+  cd catalogue-cereales-croquantes
+  vercel --prod
+
+Votre nom de domaine (ex. catalogue.cereale-croquante.com)
+  Vercel › Projet › Settings › Domains › Add, puis ajoutez chez votre registrar
+  l'enregistrement CNAME indiqué par Vercel (cname.vercel-dns.com).
+
+Modifier un texte
+  Remplacez l image correspondante dans pages/ (page-01.jpg … page-12.jpg), même format 1588×2246.

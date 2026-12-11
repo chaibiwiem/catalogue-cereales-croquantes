@@ -1,3 +1,6 @@
 {
-  "headers": [{"source": "/(pages|assets|fonts|js)/(.*)", "headers": [{"key": "Cache-Control", "value": "public, max-age=31536000, immutable"}]}]
+  "headers": [
+    {"source": "/(fonts|js)/(.*)", "headers": [{"key": "Cache-Control", "value": "public, max-age=31536000, immutable"}]},
+    {"source": "/(pages|assets)/(.*)", "headers": [{"key": "Cache-Control", "value": "public, max-age=0, must-revalidate"}]}
+  ]
 }
